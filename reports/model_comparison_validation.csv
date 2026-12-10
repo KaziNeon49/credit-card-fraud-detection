@@ -1,0 +1,5 @@
+Model,PR-AUC (val),ROC-AUC (val)
+XGBoost + SMOTE,0.791,0.971
+XGBoost (scale_pos_weight),0.785,0.983
+LogReg (class weights),0.762,0.972
+LogReg + SMOTE,0.712,0.965

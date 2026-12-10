@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+numpy
+scikit-learn>=1.5,<1.8
+xgboost
+shap
+matplotlib
+seaborn
+joblib
+jupyter
+imbalanced-learn

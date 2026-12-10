@@ -1,0 +1,3 @@
+operating point,threshold,precision,recall,F1,frauds caught,false alarms,"alerts per 1,000 txn",fraud € caught,cost no model €,cost with model €,net saving €
+Max saving,0.17,0.217,0.827,0.343,62/75,224,5.021,6162.97,7729.26,2996.29,4732.97
+Low friction,0.9,0.931,0.72,0.812,54/75,4,1.018,3806.96,7729.26,4212.3,3516.96
